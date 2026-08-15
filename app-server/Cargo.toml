@@ -36,7 +36,7 @@ half = {version = "2.7.1", features = ["serde"], optional = true}
 hex = "0.4"
 indexmap = {version = "2.13.0", features = ["serde"]}
 itertools = "0.14.0"
-jsonwebtoken = {version = "10", default-features = false, features = ["use_pem", "rust_crypto"]}
+jsonwebtoken = {version = "11", default-features = false, features = ["use_pem", "rust_crypto"]}
 jwks_client_rs = "0.6"
 lapin = "4.7"
 log = "0.4.29"
