@@ -383,7 +383,7 @@ dependencies = [
  "hex",
  "indexmap",
  "itertools",
- "jsonwebtoken",
+ "jsonwebtoken 11.0.0",
  "jwks_client_rs",
  "lapin",
  "log",
@@ -3509,6 +3509,30 @@ dependencies = [
 ]
 
 [[package]]
+name = "jsonwebtoken"
+version = "11.0.0"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "881733cbc631fc9e472e24447ce32a64bedf2da498d6d8570b08edc87de71f65"
+dependencies = [
+ "base64 0.22.1",
+ "ed25519-dalek",
+ "getrandom 0.2.17",
+ "hmac 0.12.1",
+ "js-sys",
+ "p256",
+ "p384",
+ "pem",
+ "rand 0.8.6",
+ "rsa",
+ "serde",
+ "serde_json",
+ "sha2 0.10.9",
+ "signature 2.2.0",
+ "simple_asn1",
+ "zeroize",
+]
+
+[[package]]
 name = "jwks_client_rs"
 version = "0.6.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
@@ -3516,7 +3540,7 @@ checksum = "cc6c9249b42111e3765ce8bc9a9dfd49a71760aea7f563193538eec727bb92c5"
 dependencies = [
  "async-trait",
  "chrono",
- "jsonwebtoken",
+ "jsonwebtoken 10.4.0",
  "reqwest 0.13.2",
  "serde",
  "serde_json",
